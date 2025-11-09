@@ -17,4 +17,4 @@ I designed the Planner's prompt to output itineraries in a highly structured mar
 ## External Tools and GenAI Assistance Used
 *(This section does not count toward the 300-word limit)*
 
-- GitHub Copilot: Used throughout the assignment for debugging API authentication issues, structuring system prompts, and understanding the openai-agents framework. It helped identify that environment variables weren't being loaded correctly and suggested the run_app.sh workaround.
+- GitHub Copilot: Used throughout the assignment for debugging API authentication issues, structuring system prompts, and understanding the openai-agents framework. It helped identify that environment variables weren't being loaded correctly.
